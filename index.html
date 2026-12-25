@@ -160,6 +160,87 @@
                         <i class="fas fa-arrow-right ml-3 text-sm text-blue-600 group-hover:translate-x-1 transition-transform"></i>
                     </a>
                 </div>
+              <!-- Single-Line Inline Lead Form -->
+<form id="inlineLeadForm" class="inline-lead-form">
+  <input type="text" name="name" placeholder="Full Name" required />
+  <input type="tel" name="phone" placeholder="WhatsApp Number" required />
+  <input type="email" name="email" placeholder="Email Address" required />
+  <button type="submit" id="inlineSubmitBtn">Submit</button>
+</form>
+<p id="inlineFormMsg" style="display:none; color:#22c55e; font-size:14px; margin-top:8px;">
+  Thank you! We will contact you shortly.
+</p>
+
+<style>
+  .inline-lead-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    max-width: 780px;
+    margin: 20px auto 0;
+  }
+  .inline-lead-form input {
+    flex: 1 1 180px;
+    padding: 12px 14px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: #0f172a;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+  }
+  .inline-lead-form input::placeholder {
+    color: #94a3b8;
+  }
+  .inline-lead-form button {
+    padding: 12px 24px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .inline-lead-form button:hover {
+    background: #1d4ed8;
+  }
+</style>
+
+<script>
+  // Mee existing popup form lo unna Google Apps Script Web App URL ikkada paste cheyandi
+  const SCRIPT_URL = 'MEE_GOOGLE_APPS_SCRIPT_URL_IKKADA_PETTANDI';
+
+  document.getElementById('inlineLeadForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const btn = document.getElementById('inlineSubmitBtn');
+    const msg = document.getElementById('inlineFormMsg');
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+
+    const formData = new FormData(this);
+
+    fetch(SCRIPT_URL, { method: 'POST', body: formData })
+      .then(() => {
+        msg.style.display = 'block';
+        this.reset();
+        btn.disabled = false;
+        btn.textContent = 'Submit';
+        // Google Ads conversion event track avvadaniki (optional)
+        if (typeof gtag === 'function') {
+          gtag('event', 'conversion', { 'send_to': 'AW-18653671309' });
+        }
+      })
+      .catch(() => {
+        btn.disabled = false;
+        btn.textContent = 'Submit';
+        alert('Error sending details. Please try again or WhatsApp us.');
+      });
+  });
+</script>
+
             </div>
         </section>
 
