@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="te" class="scroll-smooth">
 <head>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-THK9VSF7"></script>
 <script>
@@ -16,17 +16,17 @@
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Srepra Digital Studio | Scale Your Business</title>
+    <title>Srepra Digital Studio | మీ బిజినెస్‌ను ఆన్‌లైన్‌లో పెంచుకోండి</title>
     
-    <meta name="description" content="Practical digital growth, video reels, YouTube/Instagram management, and AI automation for local businesses, clinics, and service providers.">
+    <meta name="description" content="స్థానిక బిజినెస్‌లు, క్లినిక్‌లు మరియు సర్వీస్ ప్రొవైడర్ల కోసం ప్రాక్టికల్ డిజిటల్ గ్రోత్, వీడియో రీల్స్, YouTube/Instagram మేనేజ్‌మెంట్ మరియు AI ఆటోమేషన్.">
     
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
 
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+        body { font-family: 'Noto Sans Telugu', 'Plus Jakarta Sans', sans-serif; }
         
         .gradient-text {
             background: linear-gradient(135deg, #60a5fa, #a78bfa);
@@ -69,7 +69,7 @@
 </head>
 <body class="bg-slate-950 text-slate-100 antialiased overflow-x-hidden pb-24">
 
-    <!-- Lead Popup (Ad-Matched, 20s Delay, 10-Digit Indian Phone Validation) -->
+    <!-- Lead Popup -->
     <div id="lead-popup" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300">
         <div class="gradient-border-card w-full max-w-md bg-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl relative transform scale-95 transition-transform duration-300">
             <button onclick="closePopup()" class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg transition-colors" aria-label="Close modal">
@@ -78,43 +78,45 @@
 
             <div class="text-center mt-2">
                 <span class="bg-blue-500/10 border border-blue-500/30 text-blue-400 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-3 inline-block">
-                   <i class="fas fa-rocket mr-1"></i> Free Business Growth Blueprint
+                   <i class="fas fa-rocket mr-1"></i> ఫ్రీ బిజినెస్ గ్రోత్ గైడ్
                 </span>
-                <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-2 tracking-tight">Grow Your Business</h3>
+                <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-2 tracking-tight">మీ బిజినెస్‌ను పెంచుకోండి</h3>
                 <p class="text-xs sm:text-sm text-slate-400 mb-6 leading-relaxed">
-                    Mee business ki regular customers &amp; calls penchali anukuntunnara? Submit your info below to instantly download the <strong class="text-white">"7 Steps of Business Growth" PDF</strong> and get a free strategy audit on WhatsApp.
+                    మీ బిజినెస్‌కు రెగ్యులర్ కస్టమర్లు &amp; కాల్స్ పెంచాలనుకుంటున్నారా? కింద మీ వివరాలు ఇవ్వండి — వెంటనే <strong class="text-white">"7 Steps of Business Growth" PDF</strong> డౌన్‌లోడ్ చేసుకోండి &amp; WhatsApp లో ఫ్రీ స్ట్రాటజీ గైడెన్స్ పొందండి.
                 </p>
             </div>
 
             <form id="popup-lead-form" onsubmit="handlePopupSubmit(event)" class="space-y-4">
                 <div>
-                    <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">Full Name</label>
-                    <input type="text" id="popup-name" required placeholder="Enter your full name" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-blue-500 transition-colors">
+                    <label class="block text-[11px] font-bold text-slate-400 tracking-wider mb-1.5">మీ పూర్తి పేరు</label>
+                    <input type="text" id="popup-name" required placeholder="మీ పేరు రాయండి" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-blue-500 transition-colors">
                 </div>
                 <div>
-                    <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">WhatsApp Mobile Number (10 Digits)</label>
-                    <input type="tel" id="popup-phone" required maxlength="10" pattern="[6-9][0-9]{9}" title="Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9" placeholder="9876543210" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-blue-500 transition-colors">
+                    <label class="block text-[11px] font-bold text-slate-400 tracking-wider mb-1.5">WhatsApp మొబైల్ నంబర్ (10 అంకెలు)</label>
+                    <input type="tel" id="popup-phone" required maxlength="10" pattern="[6-9][0-9]{9}" title="దయచేసి 6, 7, 8 లేదా 9 తో మొదలయ్యే 10 అంకెల మొబైల్ నంబర్ ఇవ్వండి" placeholder="9876543210" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-blue-500 transition-colors">
                 </div>
                 <div>
-                    <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">Email Address</label>
-                    <input type="email" id="popup-email" required placeholder="Enter your email address" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-blue-500 transition-colors">
+                    <label class="block text-[11px] font-bold text-slate-400 tracking-wider mb-1.5">ఈమెయిల్ అడ్రస్</label>
+                    <input type="email" id="popup-email" required placeholder="మీ ఈమెయిల్ ఇవ్వండి" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-blue-500 transition-colors">
                 </div>
 
                 <div class="pt-2">
                     <button type="submit" id="popup-submit-btn" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-3.5 px-4 rounded-xl text-xs sm:text-sm shadow-md transition-colors flex items-center justify-center gap-2">
-                        <i class="fas fa-download text-xs"></i> Get Free PDF &amp; Grow Now
+                        <i class="fas fa-download text-xs"></i> ఫ్రీ PDF పొందండి
                     </button>
                 </div>
             </form>
         </div>
     </div>
 
-    <!-- Bottom-Center Floating Banner -->
+    <!-- Bottom-Center Floating Banner (YouTube Link + WhatsApp) -->
     <div class="fixed bottom-5 left-1/2 -translate-x-1/2 z-40 w-max max-w-[92vw]">
         <div class="flex items-center gap-4 bg-slate-900/85 backdrop-blur-md border border-slate-700/70 rounded-full pl-5 pr-2 py-2 shadow-2xl shadow-black/60">
-            <span class="text-white font-bold text-xs sm:text-sm tracking-wide whitespace-nowrap">
-                Grow with <span class="text-blue-400">SREPRA</span>
-            </span>
+            <a href="https://youtube.com/@srepra25?si=Bs78nUWFYQ-3-UqV" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 text-white hover:text-red-400 font-bold text-xs sm:text-sm tracking-wide whitespace-nowrap transition-colors">
+                <i class="fab fa-youtube text-red-500 text-base"></i>
+                <span><span class="text-blue-400">SREPRA</span> తో ఎదగండి</span>
+            </a>
             <a href="https://wa.me/919347069294?text=Hi%20Pradeep%2C%20I%20want%20to%20grow%20my%20business%20with%20SREPRA." target="_blank" rel="noopener noreferrer"
                class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-400 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-full transition-all active:scale-95 whitespace-nowrap shadow-md shadow-green-900/40">
                 <i class="fab fa-whatsapp text-base"></i>
@@ -132,17 +134,17 @@
                 
                 <div class="flex items-center space-x-4 sm:space-x-8">
                     <div id="agency-nav-links" class="hidden md:flex space-x-8 items-center">
-                        <a href="#about" class="text-slate-400 hover:text-blue-400 font-medium text-sm transition-colors">About</a>
-                        <a href="#benefits" class="text-slate-400 hover:text-blue-400 font-medium text-sm transition-colors">Benefits</a>
-                        <a href="#services" class="text-slate-400 hover:text-blue-400 font-medium text-sm transition-colors">Services</a>
-                        <a href="#pricing" class="text-slate-400 hover:text-blue-400 font-medium text-sm transition-colors">Options</a>
+                        <a href="#about" class="text-slate-400 hover:text-blue-400 font-medium text-sm transition-colors">మా గురించి</a>
+                        <a href="#benefits" class="text-slate-400 hover:text-blue-400 font-medium text-sm transition-colors">లాభాలు</a>
+                        <a href="#services" class="text-slate-400 hover:text-blue-400 font-medium text-sm transition-colors">సేవలు</a>
+                        <a href="#pricing" class="text-slate-400 hover:text-blue-400 font-medium text-sm transition-colors">ఆప్షన్స్</a>
                     </div>
                     
                     <button id="course-tab-btn" onclick="showPage('courses')" class="text-slate-200 hover:text-blue-400 font-semibold text-sm px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-500/30 transition-all flex items-center gap-2">
-                        <i class="fas fa-graduation-cap text-blue-400"></i> Mastery Academy
+                        <i class="fas fa-graduation-cap text-blue-400"></i> Mastery అకాడమీ
                     </button>
                     
-                    <a href="tel:+919347069294" class="hidden sm:inline-flex items-center bg-blue-600 text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-md hover:bg-blue-500 transition active:scale-95"><i class="fas fa-phone mr-2 text-xs"></i> Call Now</a>
+                    <a href="tel:+919347069294" class="hidden sm:inline-flex items-center bg-blue-600 text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-md hover:bg-blue-500 transition active:scale-95"><i class="fas fa-phone mr-2 text-xs"></i> కాల్ చేయండి</a>
                 </div>
             </div>
         </div>
@@ -153,104 +155,73 @@
             <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-blue-900/20 via-transparent to-transparent -z-10"></div>
             <div class="max-w-5xl mx-auto px-4 text-center">
                 <span class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full text-xs font-semibold bg-blue-950 border border-blue-800 text-blue-400 mb-6 animate__animated animate__fadeInDown">
-                    <span class="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse"></span> Local Business Digital Growth
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse"></span> లోకల్ బిజినెస్ డిజిటల్ గ్రోత్
                 </span>
-                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight mb-6 leading-[1.15] animate__animated animate__fadeInUp">
-                    Grow Your Business with <br><span class="gradient-text">Srepra Digital Studio</span>
+                <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight mb-6 leading-[1.3] animate__animated animate__fadeInUp">
+                    మీ బిజినెస్‌ను పెంచుకోండి <br><span class="gradient-text">Srepra Digital Studio తో</span>
                 </h1>
                 <p class="text-base sm:text-lg text-slate-400 max-w-3xl mx-auto mb-10 leading-relaxed animate__animated animate__fadeInUp animate__delay-1s">
-                    We help local businesses, clinics, consultants, and service providers get more customer calls and WhatsApp inquiries through high-speed websites, video reels, YouTube/Instagram management, and targeted ads.
+                    లోకల్ బిజినెస్‌లు, క్లినిక్‌లు, కన్సల్టెంట్లు మరియు సర్వీస్ ప్రొవైడర్లకు ఫాస్ట్ వెబ్‌సైట్లు, వీడియో రీల్స్, YouTube/Instagram మేనేజ్‌మెంట్ మరియు టార్గెటెడ్ Ads ద్వారా మరిన్ని కస్టమర్ కాల్స్ &amp; WhatsApp ఎంక్వైరీలు వచ్చేలా చేస్తాము.
                 </p>
                 <div class="animate__animated animate__fadeInUp animate__delay-1s">
                     <a href="https://wa.me/919347069294?text=Hi%20Pradeep%2C%20I%20want%20to%20schedule%20a%20free%20strategy%20consultation%20for%20my%20business." class="inline-flex items-center bg-white text-slate-950 px-8 py-4 rounded-full text-base font-bold shadow-lg hover:bg-slate-200 transition transform hover:-translate-y-0.5 active:scale-95 group">
-                        Talk on WhatsApp (Free Consultation)
+                        WhatsApp లో మాట్లాడండి (ఫ్రీ సలహా)
                         <i class="fas fa-arrow-right ml-3 text-sm text-blue-600 group-hover:translate-x-1 transition-transform"></i>
                     </a>
                 </div>
+              
               <!-- Single-Line Inline Lead Form -->
-<form id="inlineLeadForm" class="inline-lead-form">
-  <input type="text" name="name" placeholder="Full Name" required />
-  <input type="tel" name="phone" placeholder="WhatsApp Number" required />
-  <input type="email" name="email" placeholder="Email Address" required />
-  <button type="submit" id="inlineSubmitBtn">Submit</button>
-</form>
-<p id="inlineFormMsg" style="display:none; color:#22c55e; font-size:14px; margin-top:8px;">
-  Thank you! We will contact you shortly.
-</p>
+              <form id="inlineLeadForm" class="inline-lead-form">
+                <input type="text" name="name" placeholder="మీ పూర్తి పేరు" required />
+                <input type="tel" name="phone" maxlength="10" pattern="[6-9][0-9]{9}" placeholder="WhatsApp నంబర్ (10 అంకెలు)" required />
+                <input type="email" name="email" placeholder="ఈమెయిల్ అడ్రస్" required />
+                <button type="submit" id="inlineSubmitBtn">వివరాలు పంపండి</button>
+              </form>
+              <p id="inlineFormMsg" style="display:none; color:#22c55e; font-size:14px; margin-top:8px;">
+                ధన్యవాదాలు! మేము త్వరలోనే మీకు WhatsApp/కాల్ ద్వారా సంప్రదిస్తాము.
+              </p>
 
-<style>
-  .inline-lead-form {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    justify-content: center;
-    align-items: center;
-    max-width: 780px;
-    margin: 20px auto 0;
-  }
-  .inline-lead-form input {
-    flex: 1 1 180px;
-    padding: 12px 14px;
-    border: 1px solid #334155;
-    border-radius: 8px;
-    background: #0f172a;
-    color: #ffffff;
-    font-size: 14px;
-    outline: none;
-  }
-  .inline-lead-form input::placeholder {
-    color: #94a3b8;
-  }
-  .inline-lead-form button {
-    padding: 12px 24px;
-    background: #2563eb;
-    color: #ffffff;
-    border: none;
-    border-radius: 8px;
-    font-weight: 600;
-    cursor: pointer;
-    white-space: nowrap;
-  }
-  .inline-lead-form button:hover {
-    background: #1d4ed8;
-  }
-</style>
-
-<script>
-  // Mee existing popup form lo unna Google Apps Script Web App URL ikkada paste cheyandi
-  const SCRIPT_URL = 'MEE_GOOGLE_APPS_SCRIPT_URL_IKKADA_PETTANDI';
-
-  document.getElementById('inlineLeadForm').addEventListener('submit', function(e) {
-    e.preventDefault();
-    const btn = document.getElementById('inlineSubmitBtn');
-    const msg = document.getElementById('inlineFormMsg');
-    btn.disabled = true;
-    btn.textContent = 'Sending...';
-
-    const formData = new FormData(this);
-
-    fetch(SCRIPT_URL, { method: 'POST', body: formData })
-      .then(() => {
-        msg.style.display = 'block';
-        this.reset();
-        btn.disabled = false;
-        btn.textContent = 'Submit';
-        // Google Ads conversion event track avvadaniki (optional)
-        if (typeof gtag === 'function') {
-          gtag('event', 'conversion', { 'send_to': 'AW-18653671309' });
-        }
-      })
-      .catch(() => {
-        btn.disabled = false;
-        btn.textContent = 'Submit';
-        alert('Error sending details. Please try again or WhatsApp us.');
-      });
-  });
-</script>
-
+              <style>
+                .inline-lead-form {
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 10px;
+                  justify-content: center;
+                  align-items: center;
+                  max-width: 780px;
+                  margin: 24px auto 0;
+                }
+                .inline-lead-form input {
+                  flex: 1 1 180px;
+                  padding: 12px 14px;
+                  border: 1px solid #334155;
+                  border-radius: 8px;
+                  background: #0f172a;
+                  color: #ffffff;
+                  font-size: 14px;
+                  outline: none;
+                }
+                .inline-lead-form input::placeholder {
+                  color: #94a3b8;
+                }
+                .inline-lead-form button {
+                  padding: 12px 24px;
+                  background: #2563eb;
+                  color: #ffffff;
+                  border: none;
+                  border-radius: 8px;
+                  font-weight: 600;
+                  cursor: pointer;
+                  white-space: nowrap;
+                }
+                .inline-lead-form button:hover {
+                  background: #1d4ed8;
+                }
+              </style>
             </div>
         </section>
 
+        <!-- Founder Focus Section with YouTube Live Subscribe Box -->
         <section id="about" class="py-24 bg-slate-900/40 border-b border-slate-900 reveal">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12 sm:gap-16">
                 <div class="w-full md:w-1/2 relative flex justify-center">
@@ -258,15 +229,26 @@
                     <img src="https://cdn.wdgtsrc.com/5d250c3a010f8b89fa2e563a6ebfb2368825259/1db08db4-db79-4e50-8024-5ebd56cf02ee__1_-removebg-previhgfew%20(1)%20(1).png" alt="Pradeep Kudumula" class="rounded-2xl shadow-2xl w-full max-w-xs sm:max-w-sm bg-slate-900 border border-slate-800">
                 </div>
                 <div class="w-full md:w-1/2">
-                    <span class="text-xs font-bold text-blue-400 uppercase tracking-widest block mb-2">Founder Focus</span>
-                    <h2 class="text-3xl font-bold text-white mb-6 tracking-tight">Meet Pradeep Kudumula</h2>
+                    <span class="text-xs font-bold text-blue-400 uppercase tracking-widest block mb-2">ఫౌండర్ పరిచయం</span>
+                    <h2 class="text-3xl font-bold text-white mb-6 tracking-tight">ప్రదీప్ కుడుముల (Pradeep Kudumula)</h2>
                     <p class="text-base sm:text-lg text-slate-400 mb-6 leading-relaxed">
-                        At <strong class="text-white">Srepra Digital Studio</strong>, we focus on simple, practical digital systems that bring real customers to your business.
+                        <strong class="text-white">Srepra Digital Studio</strong> లో మేము మీ బిజినెస్‌కు నిజమైన కస్టమర్లను తీసుకొచ్చే సింపుల్ మరియు ప్రాక్టికల్ డిజిటల్ సిస్టమ్స్‌పై పని చేస్తాము.
                     </p>
-                    <div class="bg-slate-900/60 p-6 rounded-xl border border-slate-800 shadow-inner">
-                        <p class="text-base text-slate-300 font-medium">
-                            Whether you run a local shop, dental/skin clinic, astrology consultation, or service business, our goal is simple: build trust online and convert local views directly into phone calls and WhatsApp bookings.
+                    <div class="bg-slate-900/60 p-6 rounded-xl border border-slate-800 shadow-inner mb-6">
+                        <p class="text-base text-slate-300 font-medium leading-relaxed">
+                            మీరు లోకల్ షాప్, డెంటల్/స్కిన్ క్లినిక్, ఆస్ట్రాలజీ కన్సల్టేషన్ లేదా ఏదైనా సర్వీస్ బిజినెస్ నడుపుతున్నా మా లక్ష్యం ఒక్కటే: ఆన్‌లైన్‌లో నమ్మకం పెంచి, లోకల్ వ్యూస్‌ను నేరుగా ఫోన్ కాల్స్ మరియు WhatsApp బుకింగ్స్‌గా మార్చడం.
                         </p>
+                    </div>
+
+                    <!-- YouTube Live Updates Box -->
+                    <div class="bg-red-950/20 border border-red-500/30 rounded-xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                        <p class="text-sm text-slate-200 leading-relaxed">
+                            <i class="fab fa-youtube text-red-500 mr-2"></i>వారానికి రెండు రోజులు Live లో కాల్స్ తీసుకుంటాము — అప్‌డేట్స్ కోసం Subscribe చేసుకోండి.
+                        </p>
+                        <a href="https://youtube.com/@srepra25?si=Bs78nUWFYQ-3-UqV" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full transition-all active:scale-95 whitespace-nowrap shadow-md shadow-red-900/30">
+                            <i class="fab fa-youtube"></i> Subscribe
+                        </a>
                     </div>
                 </div>
             </div>
@@ -275,9 +257,9 @@
         <section id="benefits" class="py-24 border-b border-slate-900 reveal">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-3xl mx-auto mb-16">
-                    <h2 class="text-3xl font-bold text-white tracking-tight mb-4">Powerful Benefits of Digital Marketing for Small Businesses</h2>
+                    <h2 class="text-3xl font-bold text-white tracking-tight mb-4">చిన్న వ్యాపారాలకు డిజిటల్ మార్కెటింగ్ వల్ల కలిగే లాభాలు</h2>
                     <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
-                        Digital marketing helps small businesses compete with big brands, reach local customers fast, and grow consistently.
+                        డిజిటల్ మార్కెటింగ్ ద్వారా చిన్న బిజినెస్‌లు కూడా పెద్ద బ్రాండ్లతో పోటీ పడుతూ, లోకల్ కస్టమర్లకు త్వరగా చేరువై నిలకడగా ఎదగవచ్చు.
                     </p>
                 </div>
                 
@@ -286,9 +268,9 @@
                         <div class="w-12 h-12 bg-emerald-950/60 border border-emerald-800/50 rounded-xl flex items-center justify-center text-emerald-400 text-xl mb-6">
                             <i class="fas fa-hand-holding-dollar"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-3">Cost-Effective</h3>
+                        <h3 class="text-lg font-bold text-white mb-3">తక్కువ ఖర్చుతో ఎక్కువ ఫలితం</h3>
                         <p class="text-slate-400 text-sm leading-relaxed flex-1">
-                            Traditional marketing can be expensive. Digital marketing offers affordable options like social media reels, Google Maps, and targeted ads for small businesses.
+                            పాత పద్ధతుల మార్కెటింగ్‌కు చాలా ఖర్చవుతుంది. కానీ సోషల్ మీడియా రీల్స్, Google Maps మరియు టార్గెటెడ్ Ads ద్వారా తక్కువ బడ్జెట్‌లోనే మంచి ఫలితాలు వస్తాయి.
                         </p>
                     </div>
 
@@ -296,9 +278,9 @@
                         <div class="w-12 h-12 bg-blue-950/60 border border-blue-800/50 rounded-xl flex items-center justify-center text-blue-400 text-xl mb-6">
                             <i class="fas fa-crosshairs"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-3">Targeted Advertising</h3>
+                        <h3 class="text-lg font-bold text-white mb-3">టార్గెటెడ్ అడ్వర్టైజింగ్</h3>
                         <p class="text-slate-400 text-sm leading-relaxed flex-1">
-                            Reach the exact local audience near your business location using Google Ads, YouTube Shorts, and Instagram/Facebook campaigns.
+                            Google Ads, YouTube Shorts మరియు Instagram/Facebook యాడ్స్ ద్వారా మీ షాప్ లేదా ఆఫీస్ చుట్టుపక్కల ఉన్న కస్టమర్లకు నేరుగా చేరుకోవచ్చు.
                         </p>
                     </div>
 
@@ -306,9 +288,9 @@
                         <div class="w-12 h-12 bg-purple-950/60 border border-purple-800/50 rounded-xl flex items-center justify-center text-purple-400 text-xl mb-6">
                             <i class="fas fa-chart-line"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-3">Higher Conversion Rates</h3>
+                        <h3 class="text-lg font-bold text-white mb-3">ఎక్కువ కస్టమర్ ఎంక్వైరీలు</h3>
                         <p class="text-slate-400 text-sm leading-relaxed flex-1">
-                            Direct WhatsApp links and fast mobile-friendly landing pages turn viewers into real inquiries without wasting clicks.
+                            డైరెక్ట్ WhatsApp లింకులు మరియు ఫాస్ట్ మొబైల్ పేజీల వల్ల, యాడ్ చూసిన వాళ్లు క్లిక్స్ వృథా కాకుండా నేరుగా మిమ్మల్ని సంప్రదిస్తారు.
                         </p>
                     </div>
 
@@ -316,9 +298,9 @@
                         <div class="w-12 h-12 bg-amber-950/60 border border-amber-800/50 rounded-xl flex items-center justify-center text-amber-400 text-xl mb-6">
                             <i class="fas fa-award"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-3">Brand Awareness &amp; Credibility</h3>
+                        <h3 class="text-lg font-bold text-white mb-3">బ్రాండ్ నమ్మకం &amp; గుర్తింపు</h3>
                         <p class="text-slate-400 text-sm leading-relaxed flex-1">
-                            Consistent YouTube &amp; Instagram videos combined with strong Google reviews build instant trust with new customers.
+                            రెగ్యులర్‌గా పెట్టే YouTube &amp; Instagram వీడియోలు, మంచి Google రివ్యూస్ వల్ల కొత్త కస్టమర్లకు మీపై వెంటనే నమ్మకం కలుగుతుంది.
                         </p>
                     </div>
 
@@ -326,9 +308,9 @@
                         <div class="w-12 h-12 bg-indigo-950/60 border border-indigo-800/50 rounded-xl flex items-center justify-center text-indigo-400 text-xl mb-6">
                             <i class="fas fa-bolt"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-3">24/7 Marketing &amp; Automation</h3>
+                        <h3 class="text-lg font-bold text-white mb-3">24/7 మార్కెటింగ్ &amp; ఆటోమేషన్</h3>
                         <p class="text-slate-400 text-sm leading-relaxed flex-1">
-                            Your digital setup works around the clock—capturing leads, sending instant WhatsApp responses, and nurturing inquiries automatically using AI tools and workflows.
+                            మీ డిజిటల్ సెటప్ 24 గంటలూ పని చేస్తుంది — AI టూల్స్ మరియు ఆటోమేషన్ ద్వారా లీడ్స్ కలెక్ట్ చేయడం, వెంటనే WhatsApp రిప్లై ఇవ్వడం ఆటోమేటిక్‌గా జరుగుతుంది.
                         </p>
                     </div>
                 </div>
@@ -337,88 +319,88 @@
 
         <section id="services" class="py-24 bg-slate-900/20 border-t border-slate-900">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
-                <h2 class="text-3xl font-bold text-white mb-3 tracking-tight">Growth Specializations</h2>
-                <p class="text-slate-400 max-w-xl mx-auto mb-16 text-xs sm:text-sm">Practical systems designed to bring consistent local visibility and inquiries.</p>
+                <h2 class="text-3xl font-bold text-white mb-3 tracking-tight">మా ముఖ్యమైన సేవలు</h2>
+                <p class="text-slate-400 max-w-xl mx-auto mb-16 text-xs sm:text-sm">మీకు నిరంతరం లోకల్ గుర్తింపు మరియు ఎంక్వైరీలు వచ్చేలా చేసే ప్రాక్టికల్ సిస్టమ్స్.</p>
                 <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
                     <div class="gradient-border-card p-6 sm:p-8 rounded-2xl hover-card text-left">
                         <div class="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center mb-6">
                             <i class="fas fa-globe text-2xl text-blue-400 drop-shadow-[0_0_8px_rgba(96,165,250,0.5)]"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-2">Fast Web Setup</h3>
-                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">Clean, mobile-first landing pages built to convert visitors directly into WhatsApp inquiries.</p>
+                        <h3 class="text-lg font-bold text-white mb-2">ఫాస్ట్ వెబ్‌సైట్ సెటప్</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">విజిటర్లను నేరుగా WhatsApp ఎంక్వైరీలుగా మార్చే క్లీన్, మొబైల్-ఫ్రెండ్లీ ల్యాండింగ్ పేజీలు.</p>
                     </div>
                     <div class="gradient-border-card p-6 sm:p-8 rounded-2xl hover-card text-left">
                         <div class="w-14 h-14 rounded-2xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center mb-6">
                             <i class="fas fa-photo-film text-2xl text-purple-400 drop-shadow-[0_0_8px_rgba(167,139,250,0.5)]"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-2">Reels &amp; Video Management</h3>
-                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">End-to-end YouTube and Instagram content creation, editing, and account maintenance.</p>
+                        <h3 class="text-lg font-bold text-white mb-2">రీల్స్ &amp; వీడియో మేనేజ్‌మెంట్</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">పూర్తి స్థాయి YouTube &amp; Instagram కంటెంట్ క్రియేషన్, ఎడిటింగ్ మరియు అకౌంట్ మెయింటెనెన్స్.</p>
                     </div>
                     <div class="gradient-border-card p-6 sm:p-8 rounded-2xl hover-card text-left">
                         <div class="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center mb-6">
                             <i class="fas fa-rectangle-ad text-2xl text-amber-400 drop-shadow-[0_0_8px_rgba(251,191,36,0.5)]"></i>
                         </div>
                         <h3 class="text-lg font-bold text-white mb-2">Google &amp; Meta Ads</h3>
-                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">Hyper-local ad campaigns focused on bringing high-intent leads straight to your phone.</p>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">నిజంగా అవసరం ఉన్న కస్టమర్లను నేరుగా మీ ఫోన్‌కు తీసుకొచ్చే లోకల్ యాడ్ క్యాంపెయిన్లు.</p>
                     </div>
                     <div class="gradient-border-card p-6 sm:p-8 rounded-2xl hover-card text-left">
                         <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-6">
                             <i class="fas fa-map-location-dot text-2xl text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.5)]"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-2">GMB Dominance</h3>
-                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">Google Business Profile optimization and review QR setup so local customers find you first.</p>
+                        <h3 class="text-lg font-bold text-white mb-2">Google Maps (GMB)</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">లోకల్ కస్టమర్లు మిమ్మల్ని మొదట కనుగొనేలా Google Business Profile &amp; రివ్యూ QR సెటప్.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Options Section (Only DFY & DIY, No Prices) -->
+        <!-- Options Section -->
         <section id="pricing" class="py-24 border-t border-slate-900">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
                 <div class="text-center mb-16">
-                    <h2 class="text-3xl font-bold text-white tracking-tight">Grow Your Business with One of Them</h2>
-                    <p class="mt-3 text-slate-400 max-w-2xl mx-auto text-xs sm:text-sm">Choose the model that fits your time and goals. Talk to us on WhatsApp for a custom plan.</p>
+                    <h2 class="text-3xl font-bold text-white tracking-tight">ఈ రెండింటిలో ఒకదానితో మీ బిజినెస్‌ను పెంచుకోండి</h2>
+                    <p class="mt-3 text-slate-400 max-w-2xl mx-auto text-xs sm:text-sm">మీ సమయం, లక్ష్యానికి సరిపోయే మోడల్‌ను ఎంచుకోండి. వివరాల కోసం WhatsApp లో మాట్లాడండి.</p>
                 </div>
                 
                 <div class="grid md:grid-cols-2 gap-8 items-stretch max-w-4xl mx-auto mb-20">
-                    <!-- Option 1: Done-For-You (DFY) -->
+                    <!-- Option 1: DFY -->
                     <div class="bg-gradient-to-b from-blue-900/60 to-slate-900 rounded-3xl p-8 flex flex-col hover-card text-white shadow-xl relative border border-blue-500/50">
-                        <div class="absolute -top-3.5 left-6 bg-blue-600 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-blue-400">Most Popular</div>
+                        <div class="absolute -top-3.5 left-6 bg-blue-600 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-blue-400">అందరూ ఎంచుకునేది</div>
                         <h3 class="text-2xl font-bold mb-2 mt-2">Done-For-You (DFY)</h3>
-                        <p class="text-blue-200 text-xs sm:text-sm mb-6">Meeru business meeda focus cheyandi, mee marketing memu handle chestham.</p>
+                        <p class="text-blue-200 text-xs sm:text-sm mb-6">మీరు బిజినెస్‌పై ఫోకస్ చేయండి, మీ మార్కెటింగ్ అంతా మేము చూసుకుంటాము.</p>
                         <ul class="space-y-3.5 text-slate-200 text-xs sm:text-sm mb-8 flex-1">
-                            <li class="flex items-start"><i class="fas fa-check text-blue-400 mt-1 mr-3 text-xs"></i> <span>YouTube or Instagram Account Maintenance</span></li>
-                            <li class="flex items-start"><i class="fas fa-check text-blue-400 mt-1 mr-3 text-xs"></i> <span>Google My Business (GMB) &amp; Maps Optimization</span></li>
-                            <li class="flex items-start"><i class="fas fa-check text-blue-400 mt-1 mr-3 text-xs"></i> <span>High-Speed Website &amp; WhatsApp Automation Setup</span></li>
-                            <li class="flex items-start"><i class="fas fa-check text-blue-400 mt-1 mr-3 text-xs"></i> <span>Monthly Video Reels / Content Creation &amp; Editing</span></li>
-                            <li class="flex items-start"><i class="fas fa-check text-blue-400 mt-1 mr-3 text-xs"></i> <span>Google &amp; Meta (Instagram/Facebook) Ads Management</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-blue-400 mt-1 mr-3 text-xs"></i> <span>YouTube లేదా Instagram అకౌంట్ మెయింటెనెన్స్</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-blue-400 mt-1 mr-3 text-xs"></i> <span>Google My Business (GMB) &amp; Maps ఆప్టిమైజేషన్</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-blue-400 mt-1 mr-3 text-xs"></i> <span>ఫాస్ట్ వెబ్‌సైట్ &amp; WhatsApp ఆటోమేషన్ సెటప్</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-blue-400 mt-1 mr-3 text-xs"></i> <span>నెలవారీ వీడియో రీల్స్ / కంటెంట్ క్రియేషన్ &amp; ఎడిటింగ్</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-blue-400 mt-1 mr-3 text-xs"></i> <span>Google &amp; Meta (Instagram/Facebook) Ads మేనేజ్‌మెంట్</span></li>
                         </ul>
                         <a href="https://wa.me/919347069294?text=Hi%20Pradeep%2C%20I%20am%20interested%20in%20the%20Done-For-You%20(DFY)%20service." target="_blank" class="block w-full text-center bg-blue-600 text-white font-bold py-3.5 rounded-xl hover:bg-blue-500 transition-all text-sm shadow-md">
-                            <i class="fab fa-whatsapp mr-2"></i> Book Free Consultation
+                            <i class="fab fa-whatsapp mr-2"></i> ఫ్రీ కన్సల్టేషన్ బుక్ చేసుకోండి
                         </a>
                     </div>
 
-                    <!-- Option 2: Do-It-Yourself (DIY) -->
+                    <!-- Option 2: Learn and Implement with Mentorship -->
                     <div class="gradient-border-card rounded-3xl p-8 flex flex-col hover-card">
-                        <div class="inline-block w-fit bg-purple-950 text-purple-300 border border-purple-700/60 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-3">Self-Paced + Guidance</div>
-                        <h3 class="text-2xl font-bold text-white mb-2">Do-It-Yourself (DIY)</h3>
-                        <p class="text-slate-400 text-xs sm:text-sm mb-6">Srepra Digital Studio guidance tho meere own ga AI tools &amp; ads nerchukoni run cheskondi.</p>
+                        <div class="inline-block w-fit bg-purple-950 text-purple-300 border border-purple-700/60 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-3">నేర్చుకుని అమలు చేయండి</div>
+                        <h3 class="text-2xl font-bold text-white mb-2">Learn and Implement with Mentorship</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm mb-6">Srepra Digital Studio గైడెన్స్‌తో మీరే స్వయంగా AI టూల్స్ &amp; యాడ్స్ నేర్చుకుని రన్ చేసుకోండి.</p>
                         <ul class="space-y-3.5 text-slate-300 text-xs sm:text-sm mb-8 flex-1">
-                            <li class="flex items-start"><i class="fas fa-check text-purple-400 mt-1 mr-3 text-xs"></i> <span>Step-by-Step Video Modules &amp; Ready Templates</span></li>
-                            <li class="flex items-start"><i class="fas fa-check text-purple-400 mt-1 mr-3 text-xs"></i> <span>AI Tools &amp; Automation (Gemini, Claude, Higgsfield, n8n)</span></li>
-                            <li class="flex items-start"><i class="fas fa-check text-purple-400 mt-1 mr-3 text-xs"></i> <span>Free Hosting Static Website Setup (GitHub Pages)</span></li>
-                            <li class="flex items-start"><i class="fas fa-check text-purple-400 mt-1 mr-3 text-xs"></i> <span>Sunday Live Q&amp;A / Mentorship Support</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-purple-400 mt-1 mr-3 text-xs"></i> <span>స్టెప్-బై-స్టెప్ వీడియో మాడ్యూల్స్ &amp; రెడీ టెంప్లేట్స్</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-purple-400 mt-1 mr-3 text-xs"></i> <span>AI టూల్స్ &amp; ఆటోమేషన్ (Gemini, Claude, Higgsfield, n8n)</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-purple-400 mt-1 mr-3 text-xs"></i> <span>ఫ్రీ హోస్టింగ్ వెబ్‌సైట్ సెటప్ (GitHub Pages)</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-purple-400 mt-1 mr-3 text-xs"></i> <span>ప్రతి ఆదివారం లైవ్ Q&amp;A / మెంటర్‌షిప్ సపోర్ట్</span></li>
                         </ul>
                         <button onclick="showPage('courses')" class="block w-full text-center bg-slate-900 border border-slate-700 text-white hover:bg-purple-600 hover:border-purple-500 font-bold py-3.5 rounded-xl transition-all text-sm">
-                            Explore Mastery Academy
+                            Mastery అకాడమీ చూడండి
                         </button>
                     </div>
                 </div>
 
                 <div class="max-w-6xl mx-auto border-t border-slate-900 pt-16">
                     <div class="text-center mb-12">
-                        <span class="text-blue-400 font-bold text-xs uppercase tracking-widest bg-slate-900 border border-slate-800 px-3 py-1 rounded-full"><i class="fas fa-handshake-angle mr-1.5"></i> Collaborative Systems</span>
-                        <h3 class="text-2xl font-bold text-white tracking-tight mt-3">Extended Support and Deep Business Analytics</h3>
+                        <span class="text-blue-400 font-bold text-xs uppercase tracking-widest bg-slate-900 border border-slate-800 px-3 py-1 rounded-full"><i class="fas fa-handshake-angle mr-1.5"></i> పూర్తి సపోర్ట్</span>
+                        <h3 class="text-2xl font-bold text-white tracking-tight mt-3">ఎక్స్టెండెడ్ సపోర్ట్ &amp; బిజినెస్ అనాలిసిస్</h3>
                     </div>
 
                     <div class="grid md:grid-cols-3 gap-6">
@@ -426,9 +408,9 @@
                             <div class="w-10 h-10 bg-blue-950/60 border border-blue-900/50 rounded-lg flex items-center justify-center text-blue-400 text-lg mb-4">
                                 <i class="fas fa-laptop-code"></i>
                             </div>
-                            <h4 class="font-bold text-base text-white mb-2">Online Live Assessment</h4>
+                            <h4 class="font-bold text-base text-white mb-2">ఆన్‌లైన్ లైవ్ అసెస్‌మెంట్</h4>
                             <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
-                                We assist you if you are handling marketing independently. Get real-time tech diagnostics and troubleshooting.
+                                మీరు సొంతంగా మార్కెటింగ్ చేసుకుంటున్నట్లయితే, టెక్నికల్ సమస్యలు &amp; డౌట్లను లైవ్‌లో క్లియర్ చేస్తాము.
                             </p>
                         </div>
 
@@ -436,9 +418,9 @@
                             <div class="w-10 h-10 bg-purple-950/60 border border-purple-900/50 rounded-lg flex items-center justify-center text-purple-400 text-lg mb-4">
                                 <i class="fas fa-comments-dollar"></i>
                             </div>
-                            <h4 class="font-bold text-base text-white mb-2">Free 1-on-1 Analysis</h4>
+                            <h4 class="font-bold text-base text-white mb-2">ఫ్రీ 1-on-1 అనాలిసిస్</h4>
                             <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
-                                We offer personalized one-on-one strategy reviews to identify leaks, bottlenecks, and quick growth steps.
+                                మీ బిజినెస్‌కు ఎక్కడ కస్టమర్లు మిస్ అవుతున్నారో తెలుసుకుని, త్వరగా ఎదగడానికి పర్సనల్ స్ట్రాటజీ చెబుతాము.
                             </p>
                         </div>
 
@@ -446,9 +428,9 @@
                             <div class="w-10 h-10 bg-emerald-950/60 border border-emerald-900/50 rounded-lg flex items-center justify-center text-emerald-400 text-lg mb-4">
                                 <i class="fab fa-whatsapp"></i>
                             </div>
-                            <h4 class="font-bold text-base text-white mb-2">WhatsApp Campaign Updates</h4>
+                            <h4 class="font-bold text-base text-white mb-2">WhatsApp లో రిపోర్ట్ అప్‌డేట్స్</h4>
                             <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
-                                Get simple, clear updates and analytics reports directly on your WhatsApp dashboard.
+                                మీ యాడ్స్ &amp; గ్రోత్ రిపోర్ట్లను సులభంగా అర్థమయ్యేలా నేరుగా మీ WhatsApp లోనే పంపిస్తాము.
                             </p>
                         </div>
                     </div>
@@ -456,45 +438,44 @@
 
                 <div class="max-w-4xl mx-auto mt-24 pt-16 border-t border-slate-900">
                     <div class="text-center mb-16">
-                        <span class="text-purple-400 font-bold text-xs uppercase tracking-widest bg-slate-900 border border-slate-800 px-3 py-1 rounded-full"><i class="fas fa-brain mr-1.5"></i> Strategic Evaluation</span>
-                        <h3 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mt-3">Essential Knowledge Blueprint</h3>
-                        <p class="text-slate-400 text-xs sm:text-sm mt-2">Why modern online visibility matters for local business growth.</p>
+                        <span class="text-purple-400 font-bold text-xs uppercase tracking-widest bg-slate-900 border border-slate-800 px-3 py-1 rounded-full"><i class="fas fa-brain mr-1.5"></i> ముఖ్యమైన ప్రశ్నలు</span>
+                        <h3 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mt-3">ఇది మీ బిజినెస్‌కు ఎందుకు అవసరం?</h3>
                     </div>
 
                     <div class="space-y-8">
                         <div class="bg-slate-900/30 border border-slate-900 p-6 sm:p-8 rounded-2xl">
                             <h4 class="text-lg font-bold text-white mb-3 flex items-start gap-3">
-                                <span class="text-blue-400 font-extrabold">Q.</span> Why do we need digital marketing?
+                                <span class="text-blue-400 font-extrabold">ప్ర.</span> మాకు డిజిటల్ మార్కెటింగ్ ఎందుకు అవసరం?
                             </h4>
                             <div class="text-slate-400 text-xs sm:text-sm leading-relaxed space-y-3 pl-6">
-                                <p>Customers search on Google Maps, YouTube, and Instagram before visiting a shop or booking a service. Traditional marketing lacks accurate targeting and clear results.</p>
+                                <p>ఈ రోజుల్లో కస్టమర్లు ఏ షాప్‌కు వెళ్లాలన్నా, సర్వీస్ బుక్ చేసుకోవాలన్నా ముందుగా Google Maps, YouTube మరియు Instagram లో సెర్చ్ చేస్తున్నారు.</p>
                                 <p class="bg-slate-950/50 p-3.5 border-l-2 border-blue-500 text-slate-300 font-medium rounded-r-xl">
-                                    Without a strong local search profile and fast landing page, customers easily move to competitors.
+                                    మంచి లోకల్ ప్రొఫైల్ &amp; ఫాస్ట్ వెబ్‌సైట్ లేకపోతే, కస్టమర్లు సులభంగా మీ పోటీదారుల దగ్గరకు వెళ్ళిపోతారు.
                                 </p>
                             </div>
                         </div>
 
                         <div class="bg-slate-900/30 border border-slate-900 p-6 sm:p-8 rounded-2xl">
                             <h4 class="text-lg font-bold text-white mb-3 flex items-start gap-3">
-                                <span class="text-emerald-400 font-extrabold">Q.</span> How is it useful for my business?
+                                <span class="text-emerald-400 font-extrabold">ప్ర.</span> ఇది నా బిజినెస్‌కు ఎలా ఉపయోగపడుతుంది?
                             </h4>
                             <div class="text-slate-400 text-xs sm:text-sm leading-relaxed space-y-3 pl-6">
-                                <p>It turns local views into direct phone calls and WhatsApp messages using video reels, targeted ads, and quick replies.</p>
+                                <p>వీడియో రీల్స్, టార్గెటెడ్ యాడ్స్ &amp; తక్షణ రిప్లైల ద్వారా లోకల్ వ్యూస్ నేరుగా ఫోన్ కాల్స్ &amp; WhatsApp మెసేజ్‌లుగా మారుతాయి.</p>
                                 <ul class="space-y-2 text-slate-300 font-medium mt-2">
-                                    <li class="flex items-center gap-2"><i class="fas fa-circle-dot text-[8px] text-emerald-400"></i> Exact location targeting for your nearby area.</li>
-                                    <li class="flex items-center gap-2"><i class="fas fa-circle-dot text-[8px] text-emerald-400"></i> Steady customer inquiries to grow your business safely.</li>
+                                    <li class="flex items-center gap-2"><i class="fas fa-circle-dot text-[8px] text-emerald-400"></i> మీ దగ్గరలోని ఏరియా వాళ్లకు మాత్రమే యాడ్స్ చూపించవచ్చు.</li>
+                                    <li class="flex items-center gap-2"><i class="fas fa-circle-dot text-[8px] text-emerald-400"></i> ప్రతి నెలా నిలకడగా కస్టమర్ ఎంక్వైరీలు పెరుగుతాయి.</li>
                                 </ul>
                             </div>
                         </div>
 
                         <div class="bg-slate-900/30 border border-slate-900 p-6 sm:p-8 rounded-2xl">
                             <h4 class="text-lg font-bold text-white mb-3 flex items-start gap-3">
-                                <span class="text-purple-400 font-extrabold">Q.</span> Why should we choose Srepra Digital Studio?
+                                <span class="text-purple-400 font-extrabold">ప్ర.</span> Srepra Digital Studio నే ఎందుకు ఎంచుకోవాలి?
                             </h4>
                             <div class="text-slate-400 text-xs sm:text-sm leading-relaxed space-y-3 pl-6">
-                                <p>You work directly with the founder—no middle layers or bloated agency retainers. We build simple, high-converting setups with clear results.</p>
+                                <p>మధ్యవర్తులు లేకుండా నేరుగా ఫౌండర్‌తోనే పని చేస్తారు. అనవసరమైన ఖర్చులు లేకుండా సింపుల్, రిజల్ట్ వచ్చే సెటప్ చేసి ఇస్తాము.</p>
                                 <p class="bg-slate-950/50 p-3.5 border-l-2 border-purple-500 text-slate-300 font-medium rounded-r-xl">
-                                    Whether you want us to manage everything (Done-For-You) or learn to do it yourself (DIY), we guide you step-by-step.
+                                    మేమే అంతా చూసుకోవాలన్నా (DFY) లేదా మీరే నేర్చుకుని అమలు చేయాలన్నా (Learn and Implement with Mentorship), ప్రతి అడుగులోనూ మీకు గైడ్ చేస్తాము.
                                 </p>
                             </div>
                         </div>
@@ -505,29 +486,29 @@
         </section>
     </div>
 
-    <!-- Mastery Academy Page (Simple English + 4-Week Step-by-Step Roadmap) -->
+    <!-- Mastery Academy Page -->
     <div id="page-courses" class="page-view pt-20 hidden animate__animated animate__fadeIn">
         <section class="py-24 relative overflow-hidden">
             <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(167,139,250,0.08)_0%,_transparent_65%)]"></div>
             <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
                 <span class="inline-flex items-center gap-1.5 py-1 px-3.5 rounded-full text-xs font-bold bg-purple-950/80 border border-purple-800 text-purple-400 mb-6 uppercase tracking-wider">
-                    <i class="fas fa-bolt text-purple-400"></i> Do-It-Yourself (DIY) with Srepra Mentorship
+                    <i class="fas fa-bolt text-purple-400"></i> Learn and Implement with Mentorship
                 </span>
-                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight mb-6 leading-[1.15]">
-                    Digital Business <br><span class="gradient-text">Transformation Mastery</span>
+                <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight mb-6 leading-[1.3]">
+                    డిజిటల్ బిజినెస్ <br><span class="gradient-text">ట్రాన్స్‌ఫర్మేషన్ మాస్టరీ</span>
                 </h1>
                 <p class="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
-                    Stop guessing. Learn the simple, step-by-step system used at <strong>Srepra Digital Studio</strong> to put your business online, create reels faster with AI, and get regular customer calls.
+                    అంచనాలతో సమయం వృథా చేయకండి. మీ బిజినెస్‌ను ఆన్‌లైన్‌లోకి తీసుకురావడం, AI తో ఫాస్ట్‌గా రీల్స్ చేయడం, రెగ్యులర్ కాల్స్ పొందడం <strong>Srepra Digital Studio</strong> స్టెప్-బై-స్టెప్ సిస్టమ్ ద్వారా నేర్చుకోండి.
                 </p>
                 
                 <div class="flex flex-wrap justify-center gap-4 text-xs font-semibold text-slate-400 max-w-3xl mx-auto mb-12">
-                    <div class="bg-slate-900 border border-slate-800 px-4 py-2 rounded-xl flex items-center"><i class="fas fa-hourglass-half text-blue-400 mr-2"></i> 4-Week Step-by-Step Plan</div>
-                    <div class="bg-slate-900 border border-slate-800 px-4 py-2 rounded-xl flex items-center"><i class="fas fa-robot text-purple-400 mr-2"></i> AI Tools &amp; Automation</div>
-                    <div class="bg-slate-900 border border-slate-800 px-4 py-2 rounded-xl flex items-center"><i class="fas fa-bullseye text-emerald-400 mr-2"></i> Local Business Lead Gen</div>
+                    <div class="bg-slate-900 border border-slate-800 px-4 py-2 rounded-xl flex items-center"><i class="fas fa-hourglass-half text-blue-400 mr-2"></i> 4-వారాల స్టెప్-బై-స్టెప్ ప్లాన్</div>
+                    <div class="bg-slate-900 border border-slate-800 px-4 py-2 rounded-xl flex items-center"><i class="fas fa-robot text-purple-400 mr-2"></i> AI టూల్స్ &amp; ఆటోమేషన్</div>
+                    <div class="bg-slate-900 border border-slate-800 px-4 py-2 rounded-xl flex items-center"><i class="fas fa-bullseye text-emerald-400 mr-2"></i> లోకల్ బిజినెస్ లీడ్ జెనరేషన్</div>
                 </div>
 
-                <a href="https://wa.me/919347069294?text=Hi%20Pradeep%2C%20I%20want%20to%20know%20more%20about%20the%20Mastery%20Academy%20(DIY)%20program." target="_blank" class="inline-flex items-center bg-purple-600 text-white font-bold px-8 py-4 rounded-full text-base shadow-lg shadow-purple-900/30 hover:bg-purple-500 transition transform hover:-translate-y-0.5 active:scale-95">
-                    <i class="fab fa-whatsapp mr-2"></i> Talk on WhatsApp
+                <a href="https://wa.me/919347069294?text=Hi%20Pradeep%2C%20I%20want%20to%20know%20more%20about%20the%20Learn%20and%20Implement%20with%20Mentorship%20program." target="_blank" class="inline-flex items-center bg-purple-600 text-white font-bold px-8 py-4 rounded-full text-base shadow-lg shadow-purple-900/30 hover:bg-purple-500 transition transform hover:-translate-y-0.5 active:scale-95">
+                    <i class="fab fa-whatsapp mr-2"></i> WhatsApp లో మాట్లాడండి
                 </a>
             </div>
         </section>
@@ -537,18 +518,18 @@
                 <div class="grid sm:grid-cols-3 gap-8 text-center">
                     <div>
                         <h4 class="text-3xl font-black text-white mb-2">100%</h4>
-                        <p class="text-purple-400 text-xs font-bold uppercase tracking-wider">Learn at Your Pace</p>
-                        <p class="text-slate-400 text-xs mt-1">Watch simple lessons and apply them to your business anytime.</p>
+                        <p class="text-purple-400 text-xs font-bold uppercase tracking-wider">మీ వీలును బట్టి నేర్చుకోండి</p>
+                        <p class="text-slate-400 text-xs mt-1">సింపుల్ వీడియో పాఠాలను ఎప్పుడైనా చూసి మీ బిజినెస్‌కు అప్లై చేసుకోవచ్చు.</p>
                     </div>
                     <div class="border-t sm:border-t-0 sm:border-l sm:border-r border-slate-800 py-6 sm:py-0">
-                        <h4 class="text-3xl font-black text-white mb-2">GitHub Based</h4>
-                        <p class="text-blue-400 text-xs font-bold uppercase tracking-wider">Zero Hosting Cost</p>
-                        <p class="text-slate-400 text-xs mt-1">Build and launch fast mobile-friendly pages completely free.</p>
+                        <h4 class="text-3xl font-black text-white mb-2">GitHub ఆధారితం</h4>
+                        <p class="text-blue-400 text-xs font-bold uppercase tracking-wider">హోస్టింగ్ ఖర్చు లేదు</p>
+                        <p class="text-slate-400 text-xs mt-1">పూర్తిగా ఉచితంగా ఫాస్ట్ మొబైల్-ఫ్రెండ్లీ వెబ్‌సైట్లను లాంచ్ చేసుకోండి.</p>
                     </div>
                     <div>
-                        <h4 class="text-3xl font-black text-white mb-2">Business Ready</h4>
-                        <p class="text-emerald-400 text-xs font-bold uppercase tracking-wider">Practical Templates</p>
-                        <p class="text-slate-400 text-xs mt-1">Ready-to-use workflows for local shops, clinics, and consultants.</p>
+                        <h4 class="text-3xl font-black text-white mb-2">బిజినెస్ రెడీ</h4>
+                        <p class="text-emerald-400 text-xs font-bold uppercase tracking-wider">ప్రాక్టికల్ టెంప్లేట్స్</p>
+                        <p class="text-slate-400 text-xs mt-1">లోకల్ షాపులు, క్లినిక్‌లు &amp; కన్సల్టెంట్ల కోసం రెడీగా ఉన్న వర్క్‌ఫ్లోస్.</p>
                     </div>
                 </div>
             </div>
@@ -557,32 +538,32 @@
         <section class="py-24">
             <div class="max-w-4xl mx-auto px-4">
                 <div class="text-center mb-16">
-                    <span class="text-xs font-bold text-purple-400 uppercase tracking-widest bg-purple-950/60 border border-purple-900/50 px-3 py-1 rounded-full">4-Week Step-by-Step Plan</span>
-                    <h2 class="text-3xl font-bold text-white mt-3 tracking-tight">How We Grow Your Business Online</h2>
+                    <span class="text-xs font-bold text-purple-400 uppercase tracking-widest bg-purple-950/60 border border-purple-900/50 px-3 py-1 rounded-full">4-వారాల స్టెప్-బై-స్టెప్ ప్లాన్</span>
+                    <h2 class="text-3xl font-bold text-white mt-3 tracking-tight">మీ బిజినెస్‌ను ఆన్‌లైన్‌లో ఎలా పెంచుతాము?</h2>
                 </div>
 
                 <div class="space-y-8">
                     <div class="gradient-border-card p-6 sm:p-8 rounded-2xl">
                         <div class="flex items-start justify-between gap-4 mb-4">
                             <div>
-                                <span class="text-xs font-bold text-blue-400 uppercase tracking-widest block mb-1">Week 01</span>
-                                <h3 class="text-xl font-extrabold text-white">Setting Up Your Business Digitally to Appear Anywhere</h3>
+                                <span class="text-xs font-bold text-blue-400 uppercase tracking-widest block mb-1">వారం 01</span>
+                                <h3 class="text-xl font-extrabold text-white">మీ బిజినెస్ ఆన్‌లైన్‌లో కనిపించేలా డిజిటల్ సెటప్</h3>
                             </div>
-                            <span class="bg-blue-950 text-blue-400 border border-blue-900 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase whitespace-nowrap">Core Setup</span>
+                            <span class="bg-blue-950 text-blue-400 border border-blue-900 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase whitespace-nowrap">బేసిక్ సెటప్</span>
                         </div>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">Build a clear offer and put your business online so customers easily find you on Google, maps, and mobile—without paying for expensive hosting.</p>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">ఖరీదైన హోస్టింగ్ లేకుండానే కస్టమర్లు మిమ్మల్ని Google మరియు Maps లో సులభంగా కనుగొనేలా సెటప్ చేయండి.</p>
                         <div class="grid sm:grid-cols-3 gap-4 border-t border-slate-800/60 pt-6">
                             <div>
-                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-blue-400 mr-2"></i> Clear Offer &amp; Audience</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Define exactly who your ideal customer is and present 1–2 simple options.</p>
+                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-blue-400 mr-2"></i> క్లియర్ ఆఫర్</h5>
+                                <p class="text-slate-500 text-xs leading-relaxed">మీ కస్టమర్లకు కావాల్సిన 1–2 సింపుల్ సర్వీస్ ఆఫర్లను సిద్ధం చేసుకోండి.</p>
                             </div>
                             <div>
-                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-blue-400 mr-2"></i> Free Website Hosting</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Launch a fast, mobile-friendly landing page on GitHub Pages at zero hosting cost.</p>
+                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-blue-400 mr-2"></i> ఫ్రీ వెబ్‌సైట్ హోస్టింగ్</h5>
+                                <p class="text-slate-500 text-xs leading-relaxed">GitHub Pages ద్వారా ఎలాంటి ఖర్చు లేకుండా ఫాస్ట్ వెబ్‌సైట్ లాంచ్ చేయండి.</p>
                             </div>
                             <div>
-                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-blue-400 mr-2"></i> Google Maps &amp; Reviews</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Set up your Google Business Profile and collect local reviews using QR codes.</p>
+                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-blue-400 mr-2"></i> Google Maps &amp; రివ్యూస్</h5>
+                                <p class="text-slate-500 text-xs leading-relaxed">GMB ప్రొఫైల్ సెటప్ మరియు QR కోడ్ ద్వారా లోకల్ రివ్యూస్ పొందండి.</p>
                             </div>
                         </div>
                     </div>
@@ -590,24 +571,24 @@
                     <div class="gradient-border-card p-6 sm:p-8 rounded-2xl">
                         <div class="flex items-start justify-between gap-4 mb-4">
                             <div>
-                                <span class="text-xs font-bold text-purple-400 uppercase tracking-widest block mb-1">Week 02</span>
-                                <h3 class="text-xl font-extrabold text-white">Create Content Faster with AI Tools &amp; Automation</h3>
+                                <span class="text-xs font-bold text-purple-400 uppercase tracking-widest block mb-1">వారం 02</span>
+                                <h3 class="text-xl font-extrabold text-white">AI టూల్స్ &amp; ఆటోమేషన్‌తో ఫాస్ట్ కంటెంట్ క్రియేషన్</h3>
                             </div>
-                            <span class="bg-purple-950 text-purple-400 border border-purple-900 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase whitespace-nowrap">Speed &amp; AI</span>
+                            <span class="bg-purple-950 text-purple-400 border border-purple-900 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase whitespace-nowrap">స్పీడ్ &amp; AI</span>
                         </div>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">Post trust-building reels regularly and automate lead replies using modern AI tools so you save time every single day.</p>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">మీ సమయం ఆదా అవుతూనే, కస్టమర్లలో నమ్మకం పెంచే రీల్స్ మరియు ఆటోమేటిక్ రిప్లైలను సెట్ చేయండి.</p>
                         <div class="grid sm:grid-cols-3 gap-4 border-t border-slate-800/60 pt-6">
                             <div>
                                 <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-purple-400 mr-2"></i> Gemini &amp; Claude</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Write video scripts, ad copy, and social captions in minutes.</p>
+                                <p class="text-slate-500 text-xs leading-relaxed">నిమిషాల్లోనే వీడియో స్క్రిప్ట్‌లు, యాడ్ కాపీ &amp; క్యాప్షన్లు రాయండి.</p>
                             </div>
                             <div>
-                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-purple-400 mr-2"></i> Higgsfield AI Video</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Generate eye-catching visuals and short reels without costly shoots.</p>
+                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-purple-400 mr-2"></i> Higgsfield AI వీడియో</h5>
+                                <p class="text-slate-500 text-xs leading-relaxed">పెద్ద షూట్లు అవసరం లేకుండా ఆకర్షణీయమైన విజువల్స్ &amp; రీల్స్ చేయండి.</p>
                             </div>
                             <div>
-                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-purple-400 mr-2"></i> n8n Automation</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Send form leads straight to Google Sheets and WhatsApp automatically.</p>
+                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-purple-400 mr-2"></i> n8n ఆటోమేషన్</h5>
+                                <p class="text-slate-500 text-xs leading-relaxed">ఫామ్ లీడ్స్ ఆటోమేటిక్‌గా Google Sheets &amp; WhatsApp కు వెళ్ళేలా చేయండి.</p>
                             </div>
                         </div>
                     </div>
@@ -615,24 +596,24 @@
                     <div class="gradient-border-card p-6 sm:p-8 rounded-2xl">
                         <div class="flex items-start justify-between gap-4 mb-4">
                             <div>
-                                <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest block mb-1">Week 03</span>
-                                <h3 class="text-xl font-extrabold text-white">Get Local Customers with WhatsApp &amp; Targeted Ads</h3>
+                                <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest block mb-1">వారం 03</span>
+                                <h3 class="text-xl font-extrabold text-white">WhatsApp &amp; టార్గెటెడ్ Ads ద్వారా లోకల్ కస్టమర్లు</h3>
                             </div>
-                            <span class="bg-emerald-950 text-emerald-400 border border-emerald-900 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase whitespace-nowrap">Lead System</span>
+                            <span class="bg-emerald-950 text-emerald-400 border border-emerald-900 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase whitespace-nowrap">లీడ్ సిస్టమ్</span>
                         </div>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">Reach nearby buyers quickly with paid ads and turn views directly into phone calls and WhatsApp chats.</p>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">పెయిడ్ యాడ్స్ ద్వారా దగ్గరలోని కస్టమర్లను త్వరగా చేరుకుని, వ్యూస్‌ను ఫోన్ కాల్స్‌గా మార్చండి.</p>
                         <div class="grid sm:grid-cols-3 gap-4 border-t border-slate-800/60 pt-6">
                             <div>
-                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-emerald-400 mr-2"></i> WhatsApp-First Setup</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Set up instant greeting replies so interested buyers never leave.</p>
+                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-emerald-400 mr-2"></i> WhatsApp సెటప్</h5>
+                                <p class="text-slate-500 text-xs leading-relaxed">ఆసక్తి ఉన్న కస్టమర్లు వెంటనే రిప్లై పొందేలా గ్రీటింగ్ మెసేజ్‌లు సెట్ చేయండి.</p>
                             </div>
                             <div>
                                 <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-emerald-400 mr-2"></i> Google &amp; Meta Ads</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Run simple, budget-friendly local ads targeting your exact area.</p>
+                                <p class="text-slate-500 text-xs leading-relaxed">మీ ఏరియాకు తగ్గట్టుగా తక్కువ బడ్జెట్‌లో సింపుల్ యాడ్స్ రన్ చేయండి.</p>
                             </div>
                             <div>
-                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-emerald-400 mr-2"></i> Fast Follow-Up</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Call or message new leads within 5–15 minutes to close more sales.</p>
+                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-emerald-400 mr-2"></i> ఫాస్ట్ ఫాలో-అప్</h5>
+                                <p class="text-slate-500 text-xs leading-relaxed">లీడ్ వచ్చిన 5–15 నిమిషాల్లో కాల్/మెసేజ్ చేసి ఎక్కువ సేల్స్ క్లోజ్ చేయండి.</p>
                             </div>
                         </div>
                     </div>
@@ -640,24 +621,24 @@
                     <div class="gradient-border-card p-6 sm:p-8 rounded-2xl">
                         <div class="flex items-start justify-between gap-4 mb-4">
                             <div>
-                                <span class="text-xs font-bold text-amber-400 uppercase tracking-widest block mb-1">Week 04</span>
-                                <h3 class="text-xl font-extrabold text-white">Analyse Your Business Profit &amp; Loss and Restructure</h3>
+                                <span class="text-xs font-bold text-amber-400 uppercase tracking-widest block mb-1">వారం 04</span>
+                                <h3 class="text-xl font-extrabold text-white">లాభనష్టాల విశ్లేషణ &amp; బిజినెస్ గ్రోత్</h3>
                             </div>
-                            <span class="bg-amber-950 text-amber-400 border border-amber-900 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase whitespace-nowrap">Growth &amp; Profit</span>
+                            <span class="bg-amber-950 text-amber-400 border border-amber-900 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase whitespace-nowrap">లాభం &amp; గ్రోత్</span>
                         </div>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">Check where your money is going, fix weak spots, and build steady monthly profit by scaling what works.</p>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">మీ డబ్బు ఎక్కడికి వెళ్తుందో చూసి, పని చేయనివి ఆపేసి, లాభదాయకమైన పద్ధతులను పెంచుకోండి.</p>
                         <div class="grid sm:grid-cols-3 gap-4 border-t border-slate-800/60 pt-6">
                             <div>
-                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-amber-400 mr-2"></i> Profit &amp; Loss Check</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Track monthly ad spend, total leads received, and real profit clearly.</p>
+                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-amber-400 mr-2"></i> ప్రాఫిట్ &amp; లాస్ చెక్</h5>
+                                <p class="text-slate-500 text-xs leading-relaxed">నెలవారీ యాడ్ ఖర్చు, వచ్చిన లీడ్స్ &amp; నిజమైన లాభాన్ని ట్రాక్ చేయండి.</p>
                             </div>
                             <div>
-                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-amber-400 mr-2"></i> Better Offers &amp; Pricing</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Restructure your services so every sale brings healthy profit.</p>
+                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-amber-400 mr-2"></i> సరైన ప్రైసింగ్</h5>
+                                <p class="text-slate-500 text-xs leading-relaxed">ప్రతి సేల్‌పై మంచి లాభం వచ్చేలా మీ ఆఫర్లను డిజైన్ చేసుకోండి.</p>
                             </div>
                             <div>
-                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-amber-400 mr-2"></i> Scale What Works</h5>
-                                <p class="text-slate-500 text-xs leading-relaxed">Stop ads that waste money and double down on winning content &amp; campaigns.</p>
+                                <h5 class="text-white text-sm font-bold mb-1 flex items-center"><i class="fas fa-circle-dot text-[8px] text-amber-400 mr-2"></i> స్కేలింగ్</h5>
+                                <p class="text-slate-500 text-xs leading-relaxed">మంచి రిజల్ట్ ఇస్తున్న యాడ్స్ &amp; కంటెంట్‌పై ఫోకస్ పెట్టి ఎదగండి.</p>
                             </div>
                         </div>
                     </div>
@@ -673,96 +654,96 @@
                         <i class="fas fa-microchip"></i>
                     </div>
                     <div>
-                        <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-2">AI Tools &amp; Workflow Automation Stack</h4>
+                        <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-2">AI టూల్స్ &amp; ఆటోమేషన్ స్టాక్</h4>
                         <p class="text-slate-400 text-xs leading-relaxed mb-3">
-                            Mee business &amp; content creation ni 10x fast cheyadaniki, manual work thagginchadaniki modern AI systems ni direct ga mee workflow lo integrate chestham:
+                            మీ బిజినెస్ &amp; కంటెంట్ క్రియేషన్‌ను 10x ఫాస్ట్ చేయడానికి, మాన్యువల్ పనిని తగ్గించడానికి ఆధునిక AI సిస్టమ్స్‌ను నేరుగా మీ వర్క్‌ఫ్లోలో కలుపుతాము:
                         </p>
                         <ul class="space-y-1.5 text-xs text-slate-300">
-                            <li><strong class="text-white">Gemini &amp; Claude:</strong> Fast ad scripts, business copywriting, strategy &amp; smart prompt engineering.</li>
-                            <li><strong class="text-white">Higgsfield:</strong> High-impact AI video generation &amp; scroll-stopping creative visuals.</li>
-                            <li><strong class="text-white">n8n Automation:</strong> WhatsApp lead routing, Google Sheets data sync &amp; hands-free workflow automation.</li>
+                            <li><strong class="text-white">Gemini &amp; Claude:</strong> ఫాస్ట్ యాడ్ స్క్రిప్ట్‌లు, బిజినెస్ కాపీరైటింగ్ &amp; స్మార్ట్ ప్రాంప్టింగ్.</li>
+                            <li><strong class="text-white">Higgsfield:</strong> ఆకర్షణీయమైన AI వీడియో జనరేషన్ &amp; క్రియేటివ్ విజువల్స్.</li>
+                            <li><strong class="text-white">n8n Automation:</strong> WhatsApp లీడ్ రౌటింగ్, Google Sheets డేటా సింక్ &amp; ఆటోమేటిక్ వర్క్‌ఫ్లోస్.</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- How to Join Section (No Price, Talk on WhatsApp, 10-digit Indian Phone Limit) -->
+        <!-- How to Join Section -->
         <section id="intake-form-section" class="py-24 bg-slate-900/40 border-t border-b border-slate-900 relative">
             <div class="max-w-5xl mx-auto px-4">
                 <div class="grid lg:grid-cols-12 gap-12 items-center">
                     
                     <div class="lg:col-span-5 space-y-6 text-center lg:text-left">
-                        <span class="bg-blue-950 border border-blue-900 text-blue-400 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">How to Join</span>
-                        <h3 class="text-3xl font-extrabold text-white tracking-tight">Complete Program &amp; Mentorship</h3>
+                        <span class="bg-blue-950 border border-blue-900 text-blue-400 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">ఎలా జాయిన్ అవ్వాలి?</span>
+                        <h3 class="text-3xl font-extrabold text-white tracking-tight">పూర్తి ప్రోగ్రామ్ &amp; మెంటర్‌షిప్</h3>
                         <p class="text-slate-400 text-sm leading-relaxed">
-                            Get practical guidance, the 4-week roadmap, AI workflow templates, and direct Sunday Q&amp;A mentorship support.
+                            ప్రాక్టికల్ గైడెన్స్, 4-వారాల రోడ్‌మ్యాప్, AI వర్క్‌ఫ్లో టెంప్లేట్లు &amp; ఆదివారం లైవ్ Q&amp;A మెంటర్‌షిప్ సపోర్ట్ పొందండి.
                         </p>
                         
                         <div class="inline-block bg-slate-950 border border-slate-800 rounded-3xl p-6 w-full text-center lg:text-left">
-                            <span class="text-xs text-blue-400 font-bold uppercase tracking-wider block mb-2">Custom Guidance &amp; Access</span>
-                            <p class="text-slate-300 text-sm font-medium mb-4">Mee requirement batti best track recommend cheyadaniki direct ga WhatsApp lo matladandi.</p>
-                            <a href="https://wa.me/919347069294?text=Hi%20Pradeep%2C%20I%20want%20details%20about%20Mastery%20Academy%20(DIY)." target="_blank" class="inline-flex items-center justify-center w-full bg-green-600 hover:bg-green-500 text-white font-bold py-3 px-4 rounded-xl text-sm transition-colors">
-                                <i class="fab fa-whatsapp mr-2"></i> Talk on WhatsApp
+                            <span class="text-xs text-blue-400 font-bold uppercase tracking-wider block mb-2">సరైన గైడెన్స్ &amp; యాక్సెస్</span>
+                            <p class="text-slate-300 text-sm font-medium mb-4">మీ అవసరానికి తగ్గ బెస్ట్ ట్రాక్ తెలుసుకోవడానికి నేరుగా WhatsApp లో మాట్లాడండి.</p>
+                            <a href="https://wa.me/919347069294?text=Hi%20Pradeep%2C%20I%20want%20details%20about%20Learn%20and%20Implement%20with%20Mentorship." target="_blank" class="inline-flex items-center justify-center w-full bg-green-600 hover:bg-green-500 text-white font-bold py-3 px-4 rounded-xl text-sm transition-colors">
+                                <i class="fab fa-whatsapp mr-2"></i> WhatsApp లో మాట్లాడండి
                             </a>
                         </div>
                     </div>
 
                     <div class="lg:col-span-7">
                         <div class="bg-slate-950 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
-                            <div class="absolute -top-3.5 right-6 bg-purple-600 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-purple-400 shadow">Quick Form</div>
-                            <h4 class="font-extrabold text-white text-lg mb-2">Tell Us About Your Business</h4>
-                            <p class="text-slate-400 text-xs mb-6">Share your details below so we can guide you properly via WhatsApp.</p>
+                            <div class="absolute -top-3.5 right-6 bg-purple-600 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-purple-400 shadow">క్విక్ ఫామ్</div>
+                            <h4 class="font-extrabold text-white text-lg mb-2">మీ బిజినెస్ గురించి చెప్పండి</h4>
+                            <p class="text-slate-400 text-xs mb-6">మీ వివరాలు కింద నింపండి — మేము WhatsApp లో మీకు సరైన గైడెన్స్ ఇస్తాము.</p>
                             
                             <form id="academy-intake-form" onsubmit="handleIntakeSubmit(event)" class="space-y-4">
                                 <div class="grid sm:grid-cols-2 gap-4">
                                     <div>
-                                        <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">Full Name <span class="text-red-500">*</span></label>
-                                        <input type="text" required id="form-name" placeholder="Your full name" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-purple-500 transition-colors">
+                                        <label class="block text-[11px] font-bold text-slate-400 tracking-wider mb-1.5">మీ పూర్తి పేరు <span class="text-red-500">*</span></label>
+                                        <input type="text" required id="form-name" placeholder="మీ పేరు" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-purple-500 transition-colors">
                                     </div>
                                     <div>
-                                        <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">WhatsApp Number (10 digits) <span class="text-red-500">*</span></label>
-                                        <input type="tel" required id="form-phone" maxlength="10" pattern="[6-9][0-9]{9}" title="Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9" placeholder="9876543210" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-purple-500 transition-colors">
+                                        <label class="block text-[11px] font-bold text-slate-400 tracking-wider mb-1.5">WhatsApp నంబర్ (10 అంకెలు) <span class="text-red-500">*</span></label>
+                                        <input type="tel" required id="form-phone" maxlength="10" pattern="[6-9][0-9]{9}" title="దయచేసి 6, 7, 8 లేదా 9 తో మొదలయ్యే 10 అంకెల మొబైల్ నంబర్ ఇవ్వండి" placeholder="9876543210" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-purple-500 transition-colors">
                                     </div>
                                 </div>
 
                                 <div>
-                                    <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">Email Address <span class="text-red-500">*</span></label>
+                                    <label class="block text-[11px] font-bold text-slate-400 tracking-wider mb-1.5">ఈమెయిల్ అడ్రస్ <span class="text-red-500">*</span></label>
                                     <input type="email" required id="form-email" placeholder="you@example.com" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-purple-500 transition-colors">
                                 </div>
 
                                 <div class="grid sm:grid-cols-2 gap-4">
                                     <div>
-                                        <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">Your Profile <span class="text-red-500">*</span></label>
+                                        <label class="block text-[11px] font-bold text-slate-400 tracking-wider mb-1.5">మీ ప్రొఫైల్ <span class="text-red-500">*</span></label>
                                         <select id="form-profile" required class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-purple-500 transition-colors appearance-none">
-                                            <option value="" disabled selected>Select Your Status</option>
-                                            <option value="Small Business Owner">Small Business Owner</option>
-                                            <option value="Clinic Owner / Doctor">Clinic Owner / Doctor</option>
-                                            <option value="Consultant / Astrologer">Consultant / Astrologer</option>
-                                            <option value="Freelancer / Content Creator">Freelancer / Content Creator</option>
-                                            <option value="Aspiring Marketer">Aspiring Marketer</option>
+                                            <option value="" disabled selected>ఎంచుకోండి</option>
+                                            <option value="Small Business Owner">చిన్న వ్యాపారి / షాప్ ఓనర్</option>
+                                            <option value="Clinic Owner / Doctor">క్లినిక్ ఓనర్ / డాక్టర్</option>
+                                            <option value="Consultant / Astrologer">కన్సల్టెంట్ / జ్యోతిష్యులు</option>
+                                            <option value="Freelancer / Content Creator">ఫ్రీలాన్సర్ / కంటెంట్ క్రియేటర్</option>
+                                            <option value="Aspiring Marketer">డిజిటల్ మార్కెటింగ్ నేర్చుకోవాలనుకునేవారు</option>
                                         </select>
                                     </div>
                                     <div>
-                                        <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">Main Goal <span class="text-red-500">*</span></label>
+                                        <label class="block text-[11px] font-bold text-slate-400 tracking-wider mb-1.5">ముఖ్యమైన లక్ష్యం <span class="text-red-500">*</span></label>
                                         <select id="form-goal" required class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-purple-500 transition-colors">
-                                            <option value="" disabled selected>Select Primary Goal</option>
-                                            <option value="Get More Customer Calls / Leads">Get More Customer Calls / Leads</option>
-                                            <option value="Learn AI Tools &amp; Automation">Learn AI Tools &amp; Automation</option>
-                                            <option value="YouTube / Instagram Growth">YouTube / Instagram Growth</option>
-                                            <option value="Build Fast Websites (GitHub Pages)">Build Fast Websites (GitHub Pages)</option>
+                                            <option value="" disabled selected>ఎంచుకోండి</option>
+                                            <option value="Get More Customer Calls / Leads">ఎక్కువ కస్టమర్ కాల్స్ / లీడ్స్</option>
+                                            <option value="Learn AI Tools &amp; Automation">AI టూల్స్ &amp; ఆటోమేషన్ నేర్చుకోవడం</option>
+                                            <option value="YouTube / Instagram Growth">YouTube / Instagram గ్రోత్</option>
+                                            <option value="Build Fast Websites (GitHub Pages)">ఫాస్ట్ వెబ్‌సైట్లు (GitHub Pages)</option>
                                         </select>
                                     </div>
                                 </div>
 
                                 <div>
-                                    <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">Describe Your Current Goal (Optional)</label>
-                                    <textarea id="form-message" rows="3" placeholder="Tell us what you want to achieve with your business..." class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-purple-500 transition-colors resize-none"></textarea>
+                                    <label class="block text-[11px] font-bold text-slate-400 tracking-wider mb-1.5">మీ లక్ష్యం గురించి రాయండి (ఐచ్ఛికం)</label>
+                                    <textarea id="form-message" rows="3" placeholder="మీ బిజినెస్‌లో మీరు ఏం సాధించాలనుకుంటున్నారో చెప్పండి..." class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-purple-500 transition-colors resize-none"></textarea>
                                 </div>
 
                                 <div class="pt-2">
                                     <button type="submit" class="w-full bg-purple-600 hover:bg-purple-500 text-white font-bold py-3.5 px-4 rounded-xl text-xs sm:text-sm shadow-md transition transform active:scale-95 flex items-center justify-center gap-2">
-                                        <i class="fab fa-whatsapp text-sm"></i> Talk on WhatsApp
+                                        <i class="fab fa-whatsapp text-sm"></i> WhatsApp లో మాట్లాడండి
                                     </button>
                                 </div>
                             </form>
@@ -775,22 +756,22 @@
 
         <section class="py-24 max-w-4xl mx-auto px-4">
             <div class="text-center mb-16">
-                <h3 class="text-2xl font-bold text-white tracking-tight">Frequently Asked Questions</h3>
-                <p class="text-slate-400 text-xs sm:text-sm mt-2">Clear answers about how the DIY mentorship works.</p>
+                <h3 class="text-2xl font-bold text-white tracking-tight">సాధారణంగా అడిగే ప్రశ్నలు (FAQ)</h3>
+                <p class="text-slate-400 text-xs sm:text-sm mt-2">Learn and Implement with Mentorship ఎలా పనిచేస్తుందో స్పష్టమైన సమాధానాలు.</p>
             </div>
 
             <div class="space-y-4">
                 <div class="bg-slate-900/60 border border-slate-800 p-5 rounded-xl">
-                    <h5 class="text-sm font-bold text-white mb-2 flex items-center"><i class="fas fa-circle-question text-purple-400 mr-2.5 text-xs"></i> How do I join?</h5>
-                    <p class="text-slate-400 text-xs leading-relaxed">Talk to us on WhatsApp first. Once confirmed, you get instant access to the step-by-step modules, templates, and Sunday live Q&amp;A schedule.</p>
+                    <h5 class="text-sm font-bold text-white mb-2 flex items-center"><i class="fas fa-circle-question text-purple-400 mr-2.5 text-xs"></i> నేను ఎలా జాయిన్ అవ్వాలి?</h5>
+                    <p class="text-slate-400 text-xs leading-relaxed">ముందుగా WhatsApp లో మాతో మాట్లాడండి. కన్ఫర్మ్ అయిన వెంటనే స్టెప్-బై-స్టెప్ మాడ్యూల్స్, టెంప్లేట్లు &amp; ఆదివారం లైవ్ Q&amp;A షెడ్యూల్ ఇస్తాము.</p>
                 </div>
                 <div class="bg-slate-900/60 border border-slate-800 p-5 rounded-xl">
-                    <h5 class="text-sm font-bold text-white mb-2 flex items-center"><i class="fas fa-circle-question text-purple-400 mr-2.5 text-xs"></i> Do I need coding experience?</h5>
-                    <p class="text-slate-400 text-xs leading-relaxed">No. We show you simple copy-paste workflows and AI tools (Gemini, Claude, n8n) to launch websites and automations without deep coding.</p>
+                    <h5 class="text-sm font-bold text-white mb-2 flex items-center"><i class="fas fa-circle-question text-purple-400 mr-2.5 text-xs"></i> కోడింగ్ అనుభవం అవసరమా?</h5>
+                    <p class="text-slate-400 text-xs leading-relaxed">అవసరం లేదు. లోతైన కోడింగ్ లేకుండానే సింపుల్ కాపీ-పేస్ట్ వర్క్‌ఫ్లోలు &amp; AI టూల్స్ (Gemini, Claude, n8n) తో వెబ్‌సైట్లు &amp; ఆటోమేషన్లు చేయడం చూపిస్తాము.</p>
                 </div>
                 <div class="bg-slate-900/60 border border-slate-800 p-5 rounded-xl">
-                    <h5 class="text-sm font-bold text-white mb-2 flex items-center"><i class="fas fa-circle-question text-purple-400 mr-2.5 text-xs"></i> Are AI tools &amp; automation updates included?</h5>
-                    <p class="text-slate-400 text-xs leading-relaxed">Yes, you get practical workflows covering Gemini, Claude, Higgsfield, and n8n automation as they evolve.</p>
+                    <h5 class="text-sm font-bold text-white mb-2 flex items-center"><i class="fas fa-circle-question text-purple-400 mr-2.5 text-xs"></i> AI టూల్స్ &amp; ఆటోమేషన్ అప్‌డేట్స్ ఉంటాయా?</h5>
+                    <p class="text-slate-400 text-xs leading-relaxed">అవును, కొత్తగా వచ్చే Gemini, Claude, Higgsfield మరియు n8n ఆటోమేషన్ వర్క్‌ఫ్లోల ప్రాక్టికల్ అప్‌డేట్స్ మీకు అందుతాయి.</p>
                 </div>
             </div>
         </section>
@@ -801,21 +782,21 @@
             <div class="grid md:grid-cols-3 gap-12 text-center md:text-left">
                 <div class="space-y-4">
                     <img src="https://cdn.wdgtsrc.com/5d250c3a010f8b89fa2e563a6ebfb2368825259/Logo-for-sandpluse.png" alt="Srepra Logo" class="h-10 w-auto mx-auto md:mx-0 filter brightness-110">
-                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">Practical video reels, social media management, AI automation, and local lead generation for growing businesses.</p>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">ఎదుగుతున్న వ్యాపారాల కోసం ప్రాక్టికల్ వీడియో రీల్స్, సోషల్ మీడియా మేనేజ్‌మెంట్, AI ఆటోమేషన్ మరియు లోకల్ లీడ్ జెనరేషన్.</p>
                 </div>
                 <div class="space-y-3.5">
-                    <h4 class="font-bold text-white text-sm uppercase tracking-wider">Contact Directives</h4>
+                    <h4 class="font-bold text-white text-sm uppercase tracking-wider">సంప్రదించండి</h4>
                     <p class="text-slate-400 text-xs sm:text-sm flex items-center justify-center md:justify-start"><i class="fas fa-envelope text-blue-400 mr-3 w-4"></i> srepra24@gmail.com</p>
                     <p class="text-slate-400 text-xs sm:text-sm flex items-center justify-center md:justify-start"><i class="fas fa-phone text-blue-400 mr-3 w-4"></i> (+91) 9347069294</p>
-                    <p class="text-slate-400 text-xs sm:text-sm flex items-center justify-center md:justify-start"><i class="fas fa-map-marker-alt text-blue-400 mr-3 w-4"></i> Prajay City, Hafeezpet, Hyderabad, 500049</p>
+                    <p class="text-slate-400 text-xs sm:text-sm flex items-center justify-center md:justify-start"><i class="fas fa-map-marker-alt text-blue-400 mr-3 w-4"></i> ప్రజయ్ సిటీ, హఫీజ్‌పేట్, హైదరాబాద్, 500049</p>
                 </div>
                 <div class="space-y-4">
-                    <h4 class="font-bold text-white text-sm uppercase tracking-wider">Connect Channels</h4>
-                    <p class="text-slate-500 text-xs">Mon - Sat | 08:00 AM - 09:00 PM IST</p>
+                    <h4 class="font-bold text-white text-sm uppercase tracking-wider">సోషల్ మీడియా</h4>
+                    <p class="text-slate-500 text-xs">సోమ - శని | ఉదయం 08:00 - రాత్రి 09:00 IST</p>
                     <div class="flex justify-center md:justify-start space-x-3 pt-1">
-                        <a href="https://www.youtube.com/@srepra25" target="_blank" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-red-950/40 border border-slate-800 text-slate-400 hover:text-red-400 flex items-center justify-center transition-colors"><i class="fab fa-youtube text-sm"></i></a>
-                        <a href="https://www.instagram.com/srepra2024/" target="_blank" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-pink-950/40 border border-slate-800 text-slate-400 hover:text-pink-400 flex items-center justify-center transition-colors"><i class="fab fa-instagram text-sm"></i></a>
-                        <a href="https://www.facebook.com/profile.php" target="_blank" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-blue-950/40 border border-slate-800 text-slate-400 hover:text-blue-400 flex items-center justify-center transition-colors"><i class="fab fa-facebook text-sm"></i></a>
+                        <a href="https://youtube.com/@srepra25?si=Bs78nUWFYQ-3-UqV" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-red-950/40 border border-slate-800 text-slate-400 hover:text-red-400 flex items-center justify-center transition-colors"><i class="fab fa-youtube text-sm"></i></a>
+                        <a href="https://www.instagram.com/srepra2024/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-pink-950/40 border border-slate-800 text-slate-400 hover:text-pink-400 flex items-center justify-center transition-colors"><i class="fab fa-instagram text-sm"></i></a>
+                        <a href="https://www.facebook.com/profile.php" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-blue-950/40 border border-slate-800 text-slate-400 hover:text-blue-400 flex items-center justify-center transition-colors"><i class="fab fa-facebook text-sm"></i></a>
                     </div>
                 </div>
             </div>
@@ -829,6 +810,35 @@
         // CONFIGURATION PARAMETERS
         const GOOGLE_SHEET_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbySMiyldwR3v9IksuAf-5KTOgrgfU3JqkUZODgVgQwQj9McWapyx9MQjsFfuT9De0h22A/exec"; 
         const GOOGLE_DRIVE_DOWNLOAD_URL = "https://drive.google.com/file/d/1XXacXag04YBxj3_gaIwZUpUVkDctISzY/view?usp=drive_link";
+
+        // Inline Lead Form Handler (Connected to same Google Sheet)
+        document.getElementById('inlineLeadForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const btn = document.getElementById('inlineSubmitBtn');
+            const msg = document.getElementById('inlineFormMsg');
+            const name = this.name.value;
+            const phone = this.phone.value;
+            const email = this.email.value;
+
+            btn.disabled = true;
+            btn.textContent = 'పంపిస్తున్నాము...';
+
+            const targetUrl = `${GOOGLE_SHEET_SCRIPT_URL}?name=${encodeURIComponent(name)}&phone=${encodeURIComponent(phone)}&email=${encodeURIComponent(email)}&source=${encodeURIComponent('Hero Inline Form')}`;
+
+            try {
+                await fetch(targetUrl, { method: 'GET' });
+                msg.style.display = 'block';
+                this.reset();
+                if (typeof gtag === 'function') {
+                    gtag('event', 'conversion', { 'send_to': 'AW-18653671309' });
+                }
+            } catch (err) {
+                alert('వివరాలు పంపడంలో సమస్య వచ్చింది. దయచేసి మళ్ళీ ప్రయత్నించండి లేదా WhatsApp చేయండి.');
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'వివరాలు పంపండి';
+            }
+        });
 
         // Lead Popup Logic Controllers
         function showPopup() {
@@ -860,7 +870,7 @@
             const email = document.getElementById('popup-email').value;
 
             submitBtn.disabled = true;
-            submitBtn.innerHTML = '<i class="fas fa-spinner animate-spin"></i> Saving Entry Details...';
+            submitBtn.innerHTML = '<i class="fas fa-spinner animate-spin"></i> సేవ్ చేస్తున్నాము...';
 
             const targetUrl = `${GOOGLE_SHEET_SCRIPT_URL}?name=${encodeURIComponent(name)}&phone=${encodeURIComponent(phone)}&email=${encodeURIComponent(email)}&source=${encodeURIComponent('Popup Grow Your Business Blueprint')}`;
 
@@ -872,10 +882,10 @@
                 document.getElementById('popup-lead-form').reset();
             } catch (error) {
                 console.error("Transmission Error:", error);
-                alert("Something went wrong with registration tracking. Please try again.");
+                alert("వివరాలు సేవ్ చేయడంలో సమస్య వచ్చింది. దయచేసి మళ్ళీ ప్రయత్నించండి.");
             } finally {
                 submitBtn.disabled = false;
-                submitBtn.innerHTML = '<i class="fas fa-download text-xs"></i> Get Free PDF &amp; Grow Now';
+                submitBtn.innerHTML = '<i class="fas fa-download text-xs"></i> ఫ్రీ PDF పొందండి';
             }
         }
 
@@ -895,12 +905,12 @@
             
             if (pageId === 'courses') {
                 if (agencyLinks) agencyLinks.classList.add('md:hidden');
-                tabBtn.innerHTML = '<i class="fas fa-arrow-left text-blue-400"></i> Back to Studio';
+                tabBtn.innerHTML = '<i class="fas fa-arrow-left text-blue-400"></i> స్టూడియోకి వెళ్లండి';
                 tabBtn.setAttribute('onclick', "showPage('agency')");
                 window.scrollTo({ top: 0, behavior: 'instant' });
             } else {
                 if (agencyLinks) agencyLinks.classList.remove('md:hidden');
-                tabBtn.innerHTML = '<i class="fas fa-graduation-cap text-blue-400"></i> Mastery Academy';
+                tabBtn.innerHTML = '<i class="fas fa-graduation-cap text-blue-400"></i> Mastery అకాడమీ';
                 tabBtn.setAttribute('onclick', "showPage('courses')");
             }
         }
@@ -916,10 +926,10 @@
             const email = document.getElementById('form-email').value;
             const profile = document.getElementById('form-profile').value;
             const goal = document.getElementById('form-goal').value;
-            const message = document.getElementById('form-message').value || "None Provided";
+            const message = document.getElementById('form-message').value || "ఏమీ రాయలేదు";
             
             submitBtn.disabled = true;
-            submitBtn.innerHTML = '<i class="fas fa-spinner animate-spin"></i> Connecting to WhatsApp...';
+            submitBtn.innerHTML = '<i class="fas fa-spinner animate-spin"></i> WhatsApp కు కనెక్ట్ చేస్తున్నాము...';
 
             const sheetTargetUrl = `${GOOGLE_SHEET_SCRIPT_URL}?name=${encodeURIComponent(name)}&phone=${encodeURIComponent(phone)}&email=${encodeURIComponent(email)}&profile=${encodeURIComponent(profile)}&goal=${encodeURIComponent(goal)}&message=${encodeURIComponent(message)}&source=${encodeURIComponent('Academy Registration Intake')}`;
             
@@ -931,7 +941,7 @@
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = originalBtnHtml;
                 
-                const textBlock = `Hello Pradeep! I want to know more about the Srepra Digital Studio Mastery Academy (DIY) program.%0A%0A--- INTAKE DATA ---%0A• Name: ${name}%0A• Phone: ${phone}%0A• Email: ${email}%0A• Current Profile: ${profile}%0A• Primary Goal: ${goal}%0A• Notes: ${message}`;
+                const textBlock = `నమస్కారం ప్రదీప్! నేను Srepra Digital Studio Learn and Implement with Mentorship ప్రోగ్రామ్ గురించి తెలుసుకోవాలనుకుంటున్నాను.%0A%0A--- వివరాలు ---%0A• పేరు: ${name}%0A• ఫోన్: ${phone}%0A• ఈమెయిల్: ${email}%0A• ప్రొఫైల్: ${profile}%0A• లక్ష్యం: ${goal}%0A• నోట్స్: ${message}`;
                 
                 const targetUrl = `https://wa.me/919347069294?text=${textBlock}`;
                 window.open(targetUrl, '_blank');
